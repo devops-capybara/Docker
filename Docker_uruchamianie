@@ -1,0 +1,10 @@
+dnaprawa/2048:1.0 
+    - dnaprawa -nazwa uzytkownika z portalu Docker Hub
+    - 2048 - nazwa kontenera
+    - 1.0 -wersja konternera (tzw. TAG)
+
+$docker run dnaprawa/2048:1.0 - uruchoienie konternera za pomoca docker run
+$docker run -d dnaprawa/2048:1.0 - "-d" uruchamia kontener w tle
+$docker run -d -p 2048:80 dnaprawa/2048:1.0 - "-p" przekierowanie portow: -p [port komputera]:[port kontenera]
+$docker ps -a - "-a" pokazuje wszystkie kontenery, domyslnie samo docker ps pokazuej tylko uruchomione kontenery
+
